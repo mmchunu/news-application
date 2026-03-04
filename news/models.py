@@ -23,9 +23,9 @@ class CustomUser(AbstractUser):
     Custom user model.
 
     Roles:
-    - Reader: Can only view articles and newsletters
-    - Journalist: Can create, view, update, delete articles/newsletters
-    - Editor: Can view, update, delete articles/newsletters
+    - Reader: Can only view articles and newsletters.
+    - Journalist: Can create, view, update, delete articles/newsletters.
+    - Editor: Can view, update, delete articles/newsletters.
     """
 
     role = models.CharField(
