@@ -108,8 +108,8 @@ def home(request):
     Home page view.
 
     Displays:
-    - Latest published articles
-    - Latest published newsletters
+    - Latest published articles.
+    - Latest published newsletters.
 
     Content is visible to both authenticated users and guests.
     """
